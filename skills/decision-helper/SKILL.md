@@ -10,8 +10,9 @@ user. No scores.
 
 Panel (newest model in each family):
 
-- Default: GPT Sol, GPT Astra, Claude Fable, Claude Opus.
-- Light: GPT Sol, GPT Terra, Claude Opus, Claude Sonnet.
+- Default: GPT Sol, Claude Fable, Claude Opus, the best Gemini available.
+- Light: GPT Sol, GPT Terra, Claude Opus, Claude Sonnet, the best Gemini
+  available.
 - Ideas: GPT Sol, GPT Terra, Claude Opus, Claude Sonnet, the best Gemini
   available, and three to five free OpenCode models. The free models change
   often: pick the best on the current list (new or stealth models are often
